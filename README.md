@@ -1,7 +1,6 @@
 # thyme-misound-rootless
 
-**Mi Sound Enhancer + ACDB Tuning Switcher for Xiaomi thyme (Mi 11 Lite 5G /
-Mi 11 Youth) running a HyperOS 4 "missi" shared-system GSI with the stock
+**Mi Sound Enhancer + ACDB Tuning Switcher for Xiaomi thyme (Mi 10S) running a HyperOS 4 "missi" shared-system GSI with the stock
 thyme vendor — fully rootless, no Magisk, no adb grants.**
 
 ## What it is
@@ -67,14 +66,6 @@ blobs/
   libs/                    libmisoundfx.so (32+64), ACDB loader libs, ADSP bins
   README.md                what each blob is and where it ships
 ```
-
-## Flashable images
-
-The 9.1 GB `super.img` is not in git — it ships as a GitHub Release
-(split into ≤2 GB parts; reassemble with `copy /b` / `cat part_* >
-super.img`, then `fastboot flash super super.img` on an unlocked
-bootloader). `docs/BUILD.md` reproduces it from the extracted
-partitions if you prefer to build it yourself.
 
 ## Key facts
 
