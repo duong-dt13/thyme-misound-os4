@@ -1,0 +1,13 @@
+# build intermediates
+*.img
+*.apk
+*.dex
+*.p12
+*.jks
+__pycache__/
+*.pyc
+# local work dirs
+work/
+images/
+*.bak
+*~
